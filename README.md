@@ -25,14 +25,14 @@
 Рис.3 видим, что модуль ядра работает
 
 <img width="624" height="316" alt="image" src="https://github.com/user-attachments/assets/25d21738-2937-40f7-95dc-2b7a014f1346" />
-Рис.4
+Рис.4 Видно что получилось после мониторинга
 
 <img width="624" height="208" alt="image" src="https://github.com/user-attachments/assets/5844a403-cc71-4caf-a26c-94ab58247ef5" />
-Рис.5 
+Рис.5 ПРобуем мониторить
 
 <img width="624" height="384" alt="image" src="https://github.com/user-attachments/assets/8cbb6cc3-a0c8-42ca-8932-748c5be4e995" />
-Рис.6
+Рис.6 Указаны файлы в единый поток
 
 <img width="624" height="473" alt="image" src="https://github.com/user-attachments/assets/5124cca9-0bcb-4363-aa34-31420dde4036" />
-Рис.7
+Рис.7 Содержимое
 
